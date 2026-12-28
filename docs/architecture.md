@@ -43,7 +43,7 @@ Record your plan here before editing code.
 Record the commands you run and what each failure means.
 
 - Data tier: `npm run test:data --prefix octofit-tracker/backend` checks model validation and repeatable, non-destructive seeding. Current result: 5 passed; required-field validation and the seed/idempotency test pass.
-- API: `npm run test:api --prefix octofit-tracker/backend` checks request validation, activity/team CRUD, leaderboard ranking, and workout recommendations. Current result: 4 failed; failures identify unimplemented activity/team handling, an empty leaderboard, and a missing recommendation reason.
+- API: `npm run test:api --prefix octofit-tracker/backend` checks request validation, activity/team CRUD, leaderboard ranking, and workout recommendations. Current result: 4 passed.
 - Presentation: `npm test --prefix octofit-tracker/frontend` checks API-driven rendering and accessible loading, empty, and error states. Current result: 15 passed; all four routes render API data and expose the required states.
-- Backend build: `npm run build --prefix octofit-tracker/backend` checks TypeScript compilation. Run after backend changes; a failure indicates a compile/type error.
-- Frontend build: `npm run build --prefix octofit-tracker/frontend` checks TypeScript compilation and the Vite production build. Run after frontend changes; a failure indicates a compile/type error or bundling issue.
+- Backend build: `npm run build --prefix octofit-tracker/backend` checks TypeScript compilation. Current result: passed; a failure indicates a compile/type error.
+- Frontend build: `npm run build --prefix octofit-tracker/frontend` checks TypeScript compilation and the Vite production build. Current result: passed; a failure indicates a compile/type error or bundling issue.
